@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Rishnu Lal | Portfolio</title>
+    <link rel="stylesheet" href="style.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #3b82f6;
+            --dark-bg: #0f172a;
+            --panel-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-main);
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(to bottom, #1e293b, #0f172a);
+            border-bottom: 1px solid #334155;
+        }
+        .profile-img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: center top;
+            background-color: #ffffff;
+            border: 4px solid #ffffff;
+            margin-bottom: 20px;
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.6);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .profile-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 40px rgba(59, 130, 246, 0.8);
+            border-color: var(--primary);
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #1e293b;
+            border-bottom: 1px solid #334155;
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: var(--text-muted);
+            text-decoration: none;
+            padding: 15px 30px;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+        nav a:hover {
+            color: var(--primary);
+            background: rgba(59, 130, 246, 0.1);
+        }
+        .section {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 30px;
+            background: var(--panel-bg);
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            border-bottom: 2px solid var(--primary);
+            color: var(--text-main);
+            display: inline-block;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .skills span {
+            display: inline-block;
+            background: #334155;
+            padding: 8px 15px;
+            margin: 5px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            color: var(--text-main);
+        }
+        .project-card {
+            background: #0f172a;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #334155;
+            transition: transform 0.2s;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+        }
+        .project-card h3 {
+            color: var(--primary);
+            margin-top: 0;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            border-top: 1px solid #334155;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="/home/rishnu/Downloads/rishnu.jpeg" alt="Rishnu Lal" class="profile-img">
+    <h1>Rishnu Lal N</h1>
+    <p>Cybersecurity Enthusiast | Linux User | FOSS Club Member</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate cybersecurity learner and Linux enthusiast with hands-on experience
+        in penetration testing tools, open-source technologies, and system customization.
+        Actively involved in FOSS community initiatives and technical events.
+    </p>
+</section>
+
+<section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="skills">
+        <span>Linux</span>
+        <span>Parrot OS</span>
+        <span>Cybersecurity Basics</span>
+        <span>Git & GitHub</span>
+        <span>HTML & CSS</span>
+        <span>Python</span>
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <h2>Projects</h2>
+
+    <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>Professional personal portfolio using HTML, CSS, and JavaScript.</p>
+    </div>
+
+    <div class="project-card">
+        <h3>Linux Customization</h3>
+        <p>Customized Parrot OS with Windows-style UI using XFCE themes and icon packs.</p>
+    </div>
+
+    <div class="project-card">
+        <h3>Basic Pentesting Lab</h3>
+        <p>Practiced ethical hacking fundamentals using tools like Nmap and Metasploit.</p>
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Email: <b>rishnulal@example.com</b></p>
+    <p>GitHub: <b>github.com/RISHNULAL</b></p>
+    <p>LinkedIn: <b>linkedin.com/in/rishnulal</b></p>
+</section>
+
+<footer>
+    <p>© 2026 Rishnu Lal N | Built with ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
